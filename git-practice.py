@@ -1,2 +1,2 @@
-world = "Hello World"
-print(world)
+def hello_world():
+  print("Hello World")

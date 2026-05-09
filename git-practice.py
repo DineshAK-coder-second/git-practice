@@ -1,1 +1,2 @@
-print ("Hello World")
+world = "Hello World"
+print(world)
